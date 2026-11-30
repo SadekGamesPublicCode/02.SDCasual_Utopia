@@ -24,6 +24,7 @@ public class GeneralContrlSC : Singleton<GeneralContrlSC>
     [HideInInspector] LooseSC loosePnl;
     [SerializeField] AdsMN adsMN;
     [SerializeField] HomeSC home;
+    [SerializeField] GameObject updateNoticPnl;
 
     public string toDay;
     public int gameMode, deviceType, genThemeAllow, genSFXAllow;
@@ -40,8 +41,6 @@ public class GeneralContrlSC : Singleton<GeneralContrlSC>
         OnLoadBoosting();
         Invoke(nameof(ShowRatePnl), 600f);
         countdonwBoostWood = countdownBoostIron = countdownBoostStone = countdownBoostCrop = countdownBoostCrop = 0;
-
-        InvokeRepeating(nameof(OnCallLoadBannerAds), 0f, 10f);
     } 
     void InitEnviroment()
     {
@@ -65,12 +64,6 @@ public class GeneralContrlSC : Singleton<GeneralContrlSC>
         
         toDay = DateTime.Today.Day.ToString();
         CheckSoundOnStart();
-    }
-    private void AssistAdsMn()
-    {
-        print("|in assit adsmn");
-        adsMN = GameObject.Find("AdsMN").GetComponent<AdsMN>();
-        if (adsMN == null) { print("adsMN null"); }
     }
 
     #region Handle Panels Visibles
@@ -323,8 +316,16 @@ public class GeneralContrlSC : Singleton<GeneralContrlSC>
             countdonwBoostWood = countdownBoostIron = countdownBoostStone = countdownBoostCrop = countdownBoostCrop = 0;
         }
     }
-    private void OnCallLoadBannerAds()
+    public void OnShowNotify()
     {
-        adsMN.LoadAds(4);
+        updateNoticPnl.SetActive(true);
+    }
+    public void OnGoesToAppStore()
+    {
+        if (Application.platform == RuntimePlatform.Android)
+        {
+            Application.OpenURL("https://play.google.com/store/apps/details?id=com.SDSoft.Arcade_UtopiaRise_2D");
+        }
+        else if (Application.platform == RuntimePlatform.IPhonePlayer) { }
     }
 }

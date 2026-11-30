@@ -80,28 +80,28 @@ public class AdsMN : MonoBehaviour
 
     public void LoadAds(int a)
     {
-        switch (a)
+        if (a == 1)
         {
-            case 1:
-                //Load All On Init
-                bannerAds.LoadAd();
-                rewardAds.LoadAd();
-                interstitalAds.LoadAd();
-                ShowBannerAds();
-                break;
-            case 2:
-                //Load Only Interstial
-                interstitalAds.LoadAd();
-                break;
-            case 3:
-                //Load Only Reward
-                rewardAds.LoadAd();
-                break;
-            case 4:
-                //Load Only Banner
-                bannerAds.LoadAd();
-                ShowBannerAds();
-                break;
+            //Load All On Init
+            bannerAds.LoadAd();
+            rewardAds.LoadAd();
+            interstitalAds.LoadAd();
+        }
+        else if (a == 2)
+        {
+            //Load Only Interstial
+            interstitalAds.LoadAd();
+        }
+        else if (a == 3)
+        {
+            //Load Only Reward
+            rewardAds.LoadAd();
+        }
+        else if (a == 4)
+        {
+            //Load Only Banner
+            bannerAds.LoadAd();
+            Debug.Log("Call Load Banner From BannerOnAdLoadFailedEvent");
         }
     }
 
@@ -136,6 +136,7 @@ public class AdsMN : MonoBehaviour
     void RewardedVideoOnAdLoadFailedEvent(LevelPlayAdError error)
     {
         isRewardLoaded = false;
+        LoadAds(3);
         Debug.Log($"[LevelPlaySample] Received RewardedVideoOnAdLoadFailedEvent With Error: {error}");
     }
 
@@ -183,6 +184,7 @@ public class AdsMN : MonoBehaviour
     void InterstitialOnAdLoadFailedEvent(LevelPlayAdError error)
     {
         isInterstialLoaded = false;
+        LoadAds(2);
         Debug.Log($"[LevelPlaySample] Received InterstitialOnAdLoadFailedEvent With Error: {error}");
     }
 
@@ -217,11 +219,13 @@ public class AdsMN : MonoBehaviour
     #region Banner AdInfo
     void BannerOnAdLoadedEvent(LevelPlayAdInfo adInfo)
     {
+        ShowBannerAds();
         Debug.Log($"[LevelPlaySample] Received BannerOnAdLoadedEvent With AdInfo: {adInfo}");
     }
 
     void BannerOnAdLoadFailedEvent(LevelPlayAdError error)
     {
+        LoadAds(4);
         Debug.Log($"[LevelPlaySample] Received BannerOnAdLoadFailedEvent With Error: {error}");
     }
 
