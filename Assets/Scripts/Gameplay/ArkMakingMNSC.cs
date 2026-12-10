@@ -25,6 +25,7 @@ public class ArkMakingMNSC : MonoBehaviour
     public int treeOnScreenCapacity, randTreeToSpawn;
     [HideInInspector] public int playerHP, playerXp, playerTargetXP, playerHPFull, playerLevel;
     private int playtimeCount;
+    private int curArkLevel;
     void Start()
     {
         genCtrl = GameObject.Find("CAN_GenControl").GetComponent<GeneralContrlSC>();
@@ -36,6 +37,9 @@ public class ArkMakingMNSC : MonoBehaviour
         treeOnScreenCapacity = 100;
         playtimeCount = 0;
         genCtrl.AssitsGamemode(1);
+
+        curArkLevel = dataCtr.pCurArkLevel;
+
         GetPlayerDatas();
         OnInitMap();
         SpawnIronMine();
@@ -337,5 +341,19 @@ public class ArkMakingMNSC : MonoBehaviour
     public void OnSwitchWeap()
     {
         player.SwitchWeapPlayer();
+    }
+    public void OnUpdateArkLevel()
+    {
+        if(IsAllowUpLevel() == true)
+        {
+            int tempLv = dataCtr.pCurArkLevel;
+            tempLv++;
+            dataCtr.UpdateArkLevel(tempLv);
+            curArkLevel = dataCtr.pCurArkLevel;
+        }
+    }
+    private bool IsAllowUpLevel()
+    {
+        return true;
     }
 }

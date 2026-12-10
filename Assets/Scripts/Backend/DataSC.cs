@@ -1,3 +1,4 @@
+using JetBrains.Annotations;
 using Newtonsoft.Json.Linq;
 using System.Collections;
 using System.Collections.Generic;
@@ -23,6 +24,7 @@ public class DataSC : MonoBehaviour
     //In-game boosting
     [HideInInspector] public int pBoostWood, pBoostIron, pBoostStone, pBoostFruits, pBoostCrop, pBoostCoin;
     [HideInInspector] public int pHP, pXP, pLv;
+    [HideInInspector] public int pCurArkLevel;
 
     [SerializeField] SaveSystem saveSys;
     private void Awake()
@@ -59,6 +61,7 @@ public class DataSC : MonoBehaviour
         PlayerPrefs.SetInt("HasPlayed", 1);
         PlayerPrefs.SetString("PlayerName", nameFistPlay);
 
+        PlayerPrefs.SetInt("ArkLevel", 1);
         PlayerPrefs.SetInt("TotalCoin", 0); //Actual player in-game currency
         PlayerPrefs.SetInt("TotalGems", 0); //Player's PIA currency
 
@@ -87,6 +90,7 @@ public class DataSC : MonoBehaviour
     private void LoadOldPlayer()
     {
         pName = PlayerPrefs.GetString("PlayerName");
+        pCurArkLevel = PlayerPrefs.GetInt("ArkLevel");
         pGems = PlayerPrefs.GetInt("TotalGems");
         pCoin = PlayerPrefs.GetInt("TotalCoin");
         pTheme = PlayerPrefs.GetInt("soundState");
@@ -127,6 +131,11 @@ public class DataSC : MonoBehaviour
     {
         PlayerPrefs.SetString("PlayerName", name);
         pName = PlayerPrefs.GetString("PlayerName");
+    }
+    public void UpdateArkLevel(int a)
+    {
+        PlayerPrefs.SetInt("ArkLevel", a);
+        pCurArkLevel = PlayerPrefs.GetInt("ArkLevel");
     }
     public void UpdateTotalScore(int currency)
     {

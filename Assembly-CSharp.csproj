@@ -67,6 +67,7 @@
     <Compile Include="Assets\Scripts\WeapSysSC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\HenSC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\CatSC.cs" />
+    <Compile Include="Assets\Scripts\Structure\WheatFarmSC.cs" />
     <Compile Include="Assets\Scripts\Ads\AdConfig.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\AgoraGoatSC.cs" />
     <Compile Include="Assets\Scripts\Ads\AdsMN.cs" />
@@ -77,6 +78,7 @@
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\PeacockSC.cs" />
     <Compile Include="Assets\Scripts\StoneSC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\GeneralContrlSC.cs" />
+    <Compile Include="Assets\Scripts\Structure\StoneMineSC.cs" />
     <Compile Include="Assets\Scripts\Interface\PlayerInforSC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\SnakeSC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\ZebraSC.cs" />
@@ -88,11 +90,13 @@
     <Compile Include="Assets\Scripts\Backend\InventoryData.cs" />
     <Compile Include="Assets\Scripts\ReminderNoticfySC.cs" />
     <Compile Include="Assets\Scripts\PlayerAtkSC.cs" />
+    <Compile Include="Assets\Scripts\Gameplay\UnitsNPC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\TurkeySC.cs" />
     <Compile Include="Assets\Scripts\Backend\CreditPanelSC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\TrexSC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\ElephantSC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\KoalaSC.cs" />
+    <Compile Include="Assets\Scripts\Structure\OrchisSC.cs" />
     <Compile Include="Assets\Scripts\CentralPos.cs" />
     <Compile Include="Assets\Scripts\Backend\SaveSystem.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\PigSC.cs" />
@@ -100,15 +104,18 @@
     <Compile Include="Assets\Scripts\CraftingMN.cs" />
     <Compile Include="Assets\Scripts\BuildingData.cs" />
     <Compile Include="Assets\Scripts\Gameplay\IDamageablePlayer.cs" />
+    <Compile Include="Assets\Scripts\Structure\ResidentSC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalSpawnerSC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\ChickenSC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\ChickSC.cs" />
     <Compile Include="Assets\Scripts\Backend\TipsList.cs" />
+    <Compile Include="Assets\Scripts\Structure\IronMinesSC.cs" />
+    <Compile Include="Assets\Scripts\Gameplay\GuardSC.cs" />
     <Compile Include="Assets\Scripts\SleepMN.cs" />
+    <Compile Include="Assets\Scripts\Structure\OutpostSC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\IDamageableTarget.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\HedgehogSC.cs" />
     <Compile Include="Assets\Scripts\FruitsSC.cs" />
-    <Compile Include="Assets\Scripts\IronMinesSC.cs" />
     <Compile Include="Assets\Scripts\Backend\SceneMN.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\CricketSC.cs" />
     <Compile Include="Assets\Scripts\Interface\AchievementSC.cs" />
@@ -118,22 +125,26 @@
     <Compile Include="Assets\Scripts\LooseSC.cs" />
     <Compile Include="Assets\Scripts\Backend\UpdateCheckerSC.cs" />
     <Compile Include="Assets\Scripts\Interface\CreditSC.cs" />
+    <Compile Include="Assets\Scripts\Structure\MedicareSC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\LionSC.cs" />
     <Compile Include="Assets\Scripts\ExpItemSC.cs" />
     <Compile Include="Assets\Scripts\Backend\SettingSC.cs" />
+    <Compile Include="Assets\Scripts\Gameplay\PeasantSC.cs" />
     <Compile Include="Assets\Scripts\Interface\DailyRewardSC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\NoahSC.cs" />
+    <Compile Include="Assets\Scripts\Structure\BakerySC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\CowSC.cs" />
     <Compile Include="Assets\Scripts\CraftingSysSC.cs" />
     <Compile Include="Assets\Scripts\Interface\ShopSC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\GooseSC.cs" />
     <Compile Include="Assets\Scripts\Backend\SoundSC.cs" />
+    <Compile Include="Assets\Scripts\Structure\ChapelSC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\RamSC.cs" />
+    <Compile Include="Assets\Scripts\Structure\BarrackSC.cs" />
     <Compile Include="Assets\Scripts\OxSC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\RabbitSC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\CrabSC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\DogSC.cs" />
-    <Compile Include="Assets\Scripts\StoneMineSC.cs" />
     <Compile Include="Assets\Scripts\FoodSC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\AnimalSC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\HorseSC.cs" />
@@ -145,15 +156,15 @@
     <Compile Include="Assets\Scripts\Backend\MainThemeSC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\GiraffSC.cs" />
     <Compile Include="Assets\Scripts\Interface\LeaderSC.cs" />
+    <Compile Include="Assets\Scripts\Structure\MarketSC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\DragonSC.cs" />
+    <Compile Include="Assets\Scripts\Structure\DockSC.cs" />
     <Compile Include="Assets\Scripts\Interface\HomeSC.cs" />
     <Compile Include="Assets\Scripts\Gameplay\AnimalS\FoxSC.cs" />
     <Compile Include="Assets\Scripts\BuildMN.cs" />
     <Compile Include="Assets\Scripts\Backend\PauseSC.cs" />
     <Compile Include="Assets\Scripts\Interface\PromotionSC.cs" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Assets\AddressableAssetsData\link.xml" />
+    <Compile Include="Assets\Scripts\Structure\BlacksmithSC.cs" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">

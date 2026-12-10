@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class CropSC : ResourceItemSC
 {
+   
     void Start()
     {
         base.Start();
