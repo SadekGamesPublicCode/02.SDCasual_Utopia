@@ -17,7 +17,6 @@ public class WeapSysSC : MonoBehaviour
     }
     void OnvisibleWeap(int index)
     {
-        print("index: " + index);
         for (int i = 0; i < weapList.Count; i++)
         {
             weapList[i].SetActive(false);
@@ -29,7 +28,6 @@ public class WeapSysSC : MonoBehaviour
         curWeapIndex++;
         if (curWeapIndex >= weapList.Count)
         {
-            print("in indexer > count");
             curWeapIndex = 0;
         }
         OnvisibleWeap(curWeapIndex);

@@ -55,9 +55,9 @@ public class NoahSC : MonoBehaviour, IDamageablePlayer
         if (collision.gameObject.tag == "Logs") { cutwoodMn.OnIncreaseWoods(); }
         else if(collision.gameObject.tag == "Iron") { cutwoodMn.OnIncreaseIron(); }
         else if (collision.gameObject.tag == "Stone") { cutwoodMn.OnIncreaseStone(); }
-        else if (collision.gameObject.tag == "Fruits") { cutwoodMn.OnInCreaseFruits(); }
+        else if (collision.gameObject.tag == "Fruits") { cutwoodMn.OnIncreaseFood(); }
         else if(collision.gameObject.tag == "Foods") { cutwoodMn.OnIncreaseFood(); }
-        else if (collision.gameObject.tag == "Wheat") { cutwoodMn.OnIncreaseCrop(); }
+        else if (collision.gameObject.tag == "Wheat") { cutwoodMn.OnIncreaseFood(); }
         else if (collision.gameObject.tag == "Coin") { cutwoodMn.OnInCreaseMoney(); }
         else if(collision.gameObject.tag == "XP")
         {

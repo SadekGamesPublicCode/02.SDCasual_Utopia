@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 8620105034737832270}
   - component: {fileID: -572391215287181638}
   m_Layer: 0
-  m_Name: OBJ_Eco_Resident
+  m_Name: OBJ_Eco_ResidentLv2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -84,7 +84,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 35990f8c330d7854b8743dfe59782fb5, type: 3}
+  m_Sprite: {fileID: -2216159162496844675, guid: e8be16d01f0f90243b2c7ba3a76ffa6d, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -132,13 +132,13 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 3.46, y: 3.7}
+    oldSize: {x: 3.26, y: 2.55}
     newSize: {x: 5.12, y: 3.7}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 5.12, y: 3.7}
+  m_Size: {x: 3.26, y: 2.55}
   m_EdgeRadius: 0
 --- !u!50 &8620105034737832270
 Rigidbody2D:
@@ -179,3 +179,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5b4851e3f6b593141b0df4187277e327, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  houseLv: 2
+  civilianToSpawn: {fileID: -8780025365715945373, guid: 725f52d59f82a1e45b21ea64ca071af6, type: 3}

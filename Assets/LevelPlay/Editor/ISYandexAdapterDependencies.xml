@@ -1,17 +1,20 @@
 <dependencies>
-  <unityversion>5.29.0.0</unityversion>
+  <unityversion>5.31.0.0</unityversion>
   <androidPackages>
     <androidPackage spec="com.unity3d.ads-mediation:yandex-adapter:5.18.0">
     </androidPackage>
   </androidPackages>
   <iosPods>
-    <iosPod name="IronSourceYandexAdapter" version="5.18.0.0">
+    <iosPod name="IronSourceYandexAdapter" version="5.19.0.0">
       <sources>
         <source>https://github.com/CocoaPods/Specs</source>
       </sources>
     </iosPod>
   </iosPods>
-  <remoteSwiftPackage url="https://github.com/ironsource-mobile/LevelPlay-Yandex-Adapter-Swift-Package" version="5.18.0">
+  <remoteSwiftPackage url="https://github.com/ironsource-mobile/LevelPlay-Yandex-Adapter-Swift-Package" version="5.19.0">
     <swiftPackage name="YandexAdapter" replacesPod="IronSourceYandexAdapter" />
+  </remoteSwiftPackage>
+  <remoteSwiftPackage url="https://github.com/yandexmobile/yandex-ads-sdk-ios" version="8.8.0">
+    <swiftPackage name="YandexMobileAds" target="All" />
   </remoteSwiftPackage>
 </dependencies>

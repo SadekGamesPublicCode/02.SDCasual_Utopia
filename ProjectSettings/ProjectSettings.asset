@@ -694,7 +694,7 @@ PlayerSettings:
   webWasm2023: 0
   webEnableSubmoduleStrippingCompatibility: 0
   scriptingDefineSymbols:
-    Android: LEVELPLAY_DEPENDENCIES_INSTALLED;DOTWEEN
+    Android: LEVELPLAY_DEPENDENCIES_INSTALLED;DOTWEEN;LEVELPLAY_EDM_INSTALLED;UNITY_EDM_DISABLED
     EmbeddedLinux: DOTWEEN
     GameCoreScarlett: DOTWEEN
     GameCoreXboxOne: DOTWEEN

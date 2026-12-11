@@ -1,14 +1,22 @@
+using System;
 using UnityEngine;
 
 public class ResidentSC : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public int houseLv;
+    public PeasantSC civilianToSpawn;
+
+    [HideInInspector] DataSC data;
+    int housingCapacity;
     void Start()
     {
-        
+        data = GameObject.Find("CAN_GenControl").GetComponent<DataSC>();
+        Invoke(nameof(SpawnCivilian), 1f);
     }
-
-    // Update is called once per frame
+    void SpawnCivilian()
+    {
+        Instantiate(civilianToSpawn, transform.position, Quaternion.identity);
+    }
     void Update()
     {
         

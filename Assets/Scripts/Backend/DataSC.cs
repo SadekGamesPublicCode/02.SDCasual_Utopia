@@ -14,7 +14,7 @@ public class DataSC : MonoBehaviour
     //Player's data variables
     [HideInInspector] public string pName;
     [HideInInspector] public int pCoin, pGems;
-    [HideInInspector] public int pWoods, pIron, pStone, pCrop, pFruits;
+    [HideInInspector] public int pWoods, pIron, pStone, pFood;
     [HideInInspector] public int pSFX, pTheme;
 
     //Dialy Patrol
@@ -78,8 +78,7 @@ public class DataSC : MonoBehaviour
         PlayerPrefs.SetInt("BoostWood", 0);
         PlayerPrefs.SetInt("BoostIron", 0);
         PlayerPrefs.SetInt("BoostStone", 0);
-        PlayerPrefs.SetInt("BoostFruits", 0);
-        PlayerPrefs.SetInt("BoostCrop", 0);
+        PlayerPrefs.SetInt("BoostFood", 0);
         PlayerPrefs.SetInt("BoostCoin", 0);
         PlayerPrefs.SetInt("PlayerHP", 100); //level 1
         PlayerPrefs.SetInt("PlayerXP", 1); //level 1
@@ -201,31 +200,25 @@ public class DataSC : MonoBehaviour
     public void UpdateWoods(int value)
     {
         pWoods = value;
-        int[] a = { pWoods, pIron, pStone, pFruits, pCrop, pCoin };
+        int[] a = { pWoods, pIron, pStone, pFood, pCoin };
         saveSys.OnSaveResourceData(a);
     }
     public void UpdateIron(int value)
     {
         pIron = value;
-        int[] a = { pWoods, pIron, pStone, pFruits, pCrop, pCoin };
+        int[] a = { pWoods, pIron, pStone, pFood, pCoin };
         saveSys.OnSaveResourceData(a);
     }
     public void UpdateStone(int value)
     {
         pStone = value;
-        int[] a = { pWoods, pIron, pStone, pFruits, pCrop, pCoin };
+        int[] a = { pWoods, pIron, pStone, pFood, pCoin };
         saveSys.OnSaveResourceData(a);
     }
-    public void UpdateFruist(int value)
+    public void UpdateFood(int value)
     {
-        pFruits = value;
-        int[] a = { pWoods, pIron, pStone, pFruits, pCrop, pCoin };
-        saveSys.OnSaveResourceData(a);
-    }
-    public void UpdateCrop(int value)
-    {
-        pCrop = value;
-        int[] a = { pWoods, pIron, pStone, pFruits, pCrop, pCoin};
+        pFood = value;
+        int[] a = { pWoods, pIron, pStone, pFood, pCoin };
         saveSys.OnSaveResourceData(a);
     }
     #endregion
@@ -289,20 +282,19 @@ public class DataSC : MonoBehaviour
     #region JSON HANDLERS
     public void OnLoadInventory()
     {
-        InventoryData inventLoad = saveSys.Load();
+        InventoryData inventLoad = saveSys.LoadResourceData();
 
         pWoods = inventLoad.resourceDatas[0];
         pIron = inventLoad.resourceDatas[1];
         pStone = inventLoad.resourceDatas[2];
-        pFruits = inventLoad.resourceDatas[3];
-        pCrop = inventLoad.resourceDatas[4];
+        pFood = inventLoad.resourceDatas[3];
         pCoin = PlayerPrefs.GetInt("TotalCoin");
     }
     public void OnAutoSaveInfors()
     {
-        int[] a = { pWoods, pIron, pStone, pFruits, pCrop};
+        int[] a = { pWoods, pIron, pStone, pFood};
         saveSys.OnSaveResourceData(a);
     }
-    private void OnResetJSON() { saveSys.OnReset(); }
+    private void OnResetJSON() { saveSys.OnResetAll(); }
     #endregion
 }

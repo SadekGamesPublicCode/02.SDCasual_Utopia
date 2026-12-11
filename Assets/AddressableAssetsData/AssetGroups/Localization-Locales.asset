@@ -13,16 +13,8 @@ MonoBehaviour:
   m_Name: Localization-Locales
   m_EditorClassIdentifier: 
   m_GroupName: Localization-Locales
-  m_Data:
-    m_SerializedData: []
   m_GUID: 8f586506d03da7c41b99dcaea8da264d
   m_SerializeEntries:
-  - m_GUID: 61fbb759e21f6144bb8b5118dca8bed1
-    m_Address: Vietnamese (Vietnam) (vi-VN)
-    m_ReadOnly: 1
-    m_SerializedLabels:
-    - Locale
-    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 92eefc13de208684eae8d55334542876
     m_Address: German (de)
     m_ReadOnly: 1

@@ -3,21 +3,10 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class BuildingData : MonoBehaviour
+public class BuildingData
 {
-    // Holds data for a single building
-    [Serializable]
-    public class SingleBuildingData
-    {
-        public string buildingID; // e.g., "house", "tower"
-        public int x;
-        public int y;
-    }
-
-    // Wrapper class because JsonUtility requires a top-level object (not a raw List)
-    [Serializable]
-    public class SaveData
-    {
-        public List<SingleBuildingData> buildings = new List<SingleBuildingData>();
-    }
+    public int[] lv01StructAmount = {0, 0, 0, 0};
+    public int[] lv02StructAmount = { 0, 0, 0, 0, 0 };
+    public int[] lv03StructAmount = { 0, 0, 0, 0, 0, 0 };
+    public int[] lv04StructAmount = { 0, 0, 0, 0 };
 }

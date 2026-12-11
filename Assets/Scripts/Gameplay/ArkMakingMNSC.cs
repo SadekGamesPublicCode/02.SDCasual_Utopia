@@ -21,7 +21,7 @@ public class ArkMakingMNSC : MonoBehaviour
     //Gameplay Control variables
     [HideInInspector]
     public bool isGameStart; //Use for detech game start and pauise even
-    private int woodAmount, ironAmount, stoneAmount, fruistAmount, cropAmount, moneyAmount;
+    private int woodAmount, ironAmount, stoneAmount, foodAmount, moneyAmount;
     public int treeOnScreenCapacity, randTreeToSpawn;
     [HideInInspector] public int playerHP, playerXp, playerTargetXP, playerHPFull, playerLevel;
     private int playtimeCount;
@@ -52,8 +52,7 @@ public class ArkMakingMNSC : MonoBehaviour
         woodAmount = dataCtr.pWoods;
         ironAmount = dataCtr.pIron;
         stoneAmount = dataCtr.pStone;
-        fruistAmount = dataCtr.pFruits;
-        cropAmount = dataCtr.pCrop;
+        foodAmount = dataCtr.pFood;
         moneyAmount = dataCtr.pCoin;
 
         playerHP = dataCtr.pHP;
@@ -143,8 +142,7 @@ public class ArkMakingMNSC : MonoBehaviour
         woodsAmountTxt.text = woodAmount.ToString();
         ironAmountsTxt.text = ironAmount.ToString();
         stoneAmountsTxt.text = stoneAmount.ToString();
-        cropAmountsTxt.text = cropAmount.ToString();
-        fruitAmountsTxt.text = fruistAmount.ToString();
+        fruitAmountsTxt.text = foodAmount.ToString();
         moneyAmountsTxt.text = moneyAmount.ToString();
 
         playerExpSlide.maxValue = playerTargetXP;
@@ -180,9 +178,9 @@ public class ArkMakingMNSC : MonoBehaviour
     }
     public void OnIncreaseFood()
     {
-        fruistAmount++;
-        dataCtr.UpdateFruist(fruistAmount);
-        fruistAmount = dataCtr.pFruits;
+        foodAmount++;
+        dataCtr.UpdateFood(foodAmount);
+        foodAmount = dataCtr.pFood;
         OnHandleUIs();
     }
     public void OnIncreaseIron()
@@ -197,20 +195,6 @@ public class ArkMakingMNSC : MonoBehaviour
         stoneAmount++;
         dataCtr.UpdateStone(stoneAmount);
         stoneAmount = dataCtr.pStone;
-        OnHandleUIs();
-    }
-    public void OnInCreaseFruits()
-    {
-        fruistAmount++;
-        dataCtr.UpdateFruist(fruistAmount);
-        fruistAmount = dataCtr.pFruits;
-        OnHandleUIs();
-    }
-    public void OnIncreaseCrop()
-    {
-        cropAmount++;
-        dataCtr.UpdateCrop(cropAmount);
-        cropAmount = dataCtr.pCrop;
         OnHandleUIs();
     }
     public void OnInCreaseMoney()
